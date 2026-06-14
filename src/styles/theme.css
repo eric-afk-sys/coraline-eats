@@ -1,1 +1,64 @@
-/* theme styles added in Task 20 */
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap');
+
+:root {
+  --pink: #e0457b; --pink-light: #ff7fb0; --bg1: #fff2f9; --bg2: #fffaf3;
+  --ink: #3a2730; --muted: #9a8893; --border: #ffc3dd;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; color: var(--ink);
+  background: linear-gradient(170deg, var(--bg1), var(--bg2)); min-height: 100vh;
+}
+#root { max-width: 480px; margin: 0 auto; padding: 16px; }
+.screen { display: flex; flex-direction: column; gap: 10px; }
+.screen-title { text-align: center; color: var(--pink); margin: 4px 0; }
+.greeting { text-align: center; color: #b06; font-size: 16px; }
+.group-label { font-size: 12px; color: #cf7fa2; text-transform: uppercase; letter-spacing: .6px; font-weight: 700; margin-top: 6px; }
+
+.tag-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.pill { border: 2px solid var(--border); border-radius: 24px; padding: 7px 13px; font: inherit;
+  font-weight: 600; font-size: 13px; background: #fff; color: #a23a68; cursor: pointer; }
+.pill--on { background: linear-gradient(135deg, var(--pink-light), var(--pink)); color: #fff;
+  border-color: var(--pink); box-shadow: 0 4px 10px rgba(224,69,123,.35); transform: rotate(-2deg); }
+
+.dropdown { width: 100%; border: 2px solid var(--border); border-radius: 18px; padding: 11px 13px;
+  font: inherit; font-weight: 700; color: #a23a68; background: #fff; appearance: none; }
+
+.cta { background: linear-gradient(135deg, var(--pink-light), var(--pink)); color: #fff; border: none;
+  border-radius: 20px; padding: 13px; font: inherit; font-weight: 800; font-size: 14px; cursor: pointer;
+  box-shadow: 0 6px 16px rgba(224,69,123,.35); margin-top: 6px; }
+.cta--ghost { background: #fff; color: var(--pink); border: 2.5px solid #ffc8de; box-shadow: none; }
+
+.dish-card { display: flex; flex-direction: column; gap: 6px; background: #fff; border: 2px solid #ffe6f0;
+  border-radius: 22px; padding: 0; overflow: hidden; cursor: pointer; text-align: left; box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+.dish-card--big { grid-column: 1 / -1; }
+.dish-card__body { padding: 10px 13px 13px; }
+.dish-card__name { font-size: 16px; font-weight: 800; color: var(--ink); }
+.dish-card__meta { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+
+.dish-image { position: relative; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 30% 30%, #ffe6c7, #ffd2e6); min-height: 120px; overflow: hidden; }
+.dish-image img { width: 100%; height: 100%; object-fit: cover; }
+.dish-image__emoji { font-size: 64px; }
+.detail__hero { min-height: 180px; border-radius: 22px; }
+
+.browse__bar { display: flex; gap: 8px; align-items: center; }
+.browse__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.love-card { background: #fff; border: 3px solid #ffd9ea; border-radius: 28px; overflow: hidden;
+  box-shadow: 0 10px 26px rgba(224,69,123,.22); }
+.love-card__header { background: linear-gradient(135deg, var(--pink-light), var(--pink)); color: #fff;
+  text-align: center; padding: 10px; font-weight: 800; letter-spacing: 1px; }
+.love-card__hero { min-height: 150px; }
+.love-card__body { padding: 13px 15px; }
+.love-card__name { font-size: 18px; font-weight: 800; text-align: center; }
+.love-card__love { color: var(--pink); font-style: italic; text-align: center; margin-top: 9px; font-weight: 600; }
+
+.ingredients, .steps, .love-card__steps { padding-left: 18px; color: #6b5a63; font-size: 13px; }
+.empty-hint { text-align: center; color: var(--muted); padding: 30px 10px; }
+.error { color: #c0392b; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.add label { display: flex; flex-direction: column; font-size: 13px; gap: 3px; }
+.add input, .add textarea, .add select { border: 2px solid var(--border); border-radius: 12px; padding: 8px; font: inherit; }
+.add fieldset { border: 2px solid #ffe6f0; border-radius: 14px; }
+.check { display: inline-flex; align-items: center; gap: 4px; margin: 2px 6px; font-size: 13px; }
