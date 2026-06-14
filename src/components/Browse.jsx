@@ -18,8 +18,10 @@ export default function Browse({ recipes, onSelect, onAdd, onBack }) {
         <button type="button" className="cta" onClick={onAdd}>➕ Add new recipe</button>
         <button type="button" className="cta cta--ghost" onClick={() => {
           const blob = new Blob([exportData()], { type: 'application/json' })
-          const a = document.createElement('a'); a.href = (URL.createObjectURL ? URL.createObjectURL(blob) : '')
+          const url = URL.createObjectURL ? URL.createObjectURL(blob) : ''
+          const a = document.createElement('a'); a.href = url
           a.download = 'coraline-eats-backup.json'; a.click()
+          if (url && URL.revokeObjectURL) URL.revokeObjectURL(url)
         }}>⬆ Export</button>
         <label className="cta cta--ghost">⬇ Import
           <input type="file" accept="application/json" hidden onChange={async (e) => {

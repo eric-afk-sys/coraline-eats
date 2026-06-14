@@ -22,6 +22,12 @@ export function decodeFromSearch(search, lookup) {
   const id = params.get('id')
   if (id) return lookup(id) ?? null
   const data = params.get('data')
-  if (data) { try { return fromB64(decodeURIComponent(data)) } catch { return null } }
+  if (data) {
+    try {
+      const obj = fromB64(decodeURIComponent(data))
+      if (obj && typeof obj.name === 'string' && obj.name.length > 0) return obj
+      return null
+    } catch { return null }
+  }
   return null
 }

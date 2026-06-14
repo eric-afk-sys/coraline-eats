@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { scoreRecipe, recommend } from '../scoring'
+import { scoreRecipe, recommend, surprisePick } from '../scoring'
 
 const r = (over) => ({
   id: 'x', name: 'X', cuisine: 'Japanese', mainIngredient: 'Fish', timeMin: 20,
@@ -50,5 +50,23 @@ describe('recommend', () => {
   it('never returns more than the available recipes', () => {
     const out = recommend([r({ id: 'only' })], emptyFilters, [], 'Summer')
     expect(out).toHaveLength(1)
+  })
+})
+
+describe('surprisePick', () => {
+  const emptyFilters = { moods: [], tastes: [], nutrition: [], cuisine: null, mainIngredient: null }
+  const many = Array.from({ length: 10 }, (_, i) => ({
+    id: 'r' + i, name: 'R' + i, cuisine: 'Japanese', mainIngredient: 'Fish', timeMin: 20,
+    calorieLevel: 'med', moodTags: [], tasteTags: [], nutritionTags: [], seasonTags: [],
+    ingredients: [], steps: [],
+  }))
+  it('returns up to limit recipes, all from the input', () => {
+    const out = surprisePick(many, emptyFilters, [], 'Summer')
+    expect(out).toHaveLength(3)
+    out.forEach((r) => expect(many).toContain(r))
+  })
+  it('never returns more than available', () => {
+    const out = surprisePick(many.slice(0, 2), emptyFilters, [], 'Summer')
+    expect(out).toHaveLength(2)
   })
 })

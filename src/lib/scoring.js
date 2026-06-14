@@ -19,3 +19,18 @@ export function recommend(recipes, filters, history, season, limit = 3) {
     .slice(0, limit)
     .map((x) => x.recipe)
 }
+
+export function surprisePick(recipes, filters, history, season, poolSize = 8, limit = 3) {
+  const ranked = recipes
+    .map((recipe) => ({ recipe, score: scoreRecipe(recipe, filters, season, history) }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, poolSize)
+    .map((x) => x.recipe)
+  // shuffle the top pool, then take `limit`
+  const shuffled = [...ranked]
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]]
+  }
+  return shuffled.slice(0, limit)
+}

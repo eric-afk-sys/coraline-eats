@@ -19,4 +19,8 @@ describe('DavidView', () => {
     render(<DavidView recipe={null} />)
     expect(screen.getByText(/couldn't load this recipe/i)).toBeInTheDocument()
   })
+  it('renders a sparse custom recipe without crashing', () => {
+    render(<DavidView recipe={{ id: 'x', name: 'Sparse', emoji: '🍽', photoUrl: '', timeMin: 10 }} />)
+    expect(screen.getByText('Sparse')).toBeInTheDocument()
+  })
 })

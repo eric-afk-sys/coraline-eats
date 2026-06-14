@@ -1,4 +1,4 @@
-// 北半球按月份：3-5 春，6-8 夏，9-11 秋，12/1/2 冬
+// Northern hemisphere by month: 3-5 Spring, 6-8 Summer, 9-11 Autumn, 12/1/2 Winter
 export function getSeason(date = new Date()) {
   const m = date.getMonth() + 1
   if (m >= 3 && m <= 5) return 'Spring'

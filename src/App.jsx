@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import builtin from './data/recipes.json'
 import { getAllRecipes, getRecipeById } from './lib/recipes'
-import { recommend } from './lib/scoring'
+import { recommend, surprisePick } from './lib/scoring'
 import { getSeason } from './lib/season'
 import { addToHistory, saveCustomRecipe } from './lib/storage'
 import { decodeFromSearch } from './lib/share'
@@ -47,7 +47,7 @@ export default function App() {
   switch (screen) {
     case 'results':
       return <Results recipes={picks} onSelect={select}
-        onSurprise={() => setPicks(recommend([...allRecipes].sort(() => Math.random() - 0.5), filters, [], getSeason()))}
+        onSurprise={() => setPicks(surprisePick(allRecipes, filters, [], getSeason()))}
         onBack={() => setScreen('home')} />
     case 'detail':
       return <RecipeDetail recipe={selected} onSend={() => setScreen('card')} onBack={() => setScreen('results')} />

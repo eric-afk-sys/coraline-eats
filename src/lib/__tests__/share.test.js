@@ -30,4 +30,8 @@ describe('decodeFromSearch', () => {
     expect(decodeFromSearch('', lookup)).toBeNull()
     expect(decodeFromSearch('?id=ghost', lookup)).toBeNull()
   })
+  it('returns null for a data payload that is not a recipe', () => {
+    const payload = btoa(JSON.stringify({ foo: 1 }))
+    expect(decodeFromSearch('?data=' + payload, lookup)).toBeNull()
+  })
 })
