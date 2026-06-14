@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import DishImage from './DishImage'
 import { CUISINES, CUISINE_EMOJI } from '../constants/options'
+import { exportData, importData } from '../lib/storage'
 
 export default function Browse({ recipes, onSelect, onAdd, onBack }) {
   const [cuisine, setCuisine] = useState('')
@@ -15,6 +16,17 @@ export default function Browse({ recipes, onSelect, onAdd, onBack }) {
           {CUISINES.map((c) => <option key={c} value={c}>{CUISINE_EMOJI[c]} {c}</option>)}
         </select>
         <button type="button" className="cta" onClick={onAdd}>➕ Add new recipe</button>
+        <button type="button" className="cta cta--ghost" onClick={() => {
+          const blob = new Blob([exportData()], { type: 'application/json' })
+          const a = document.createElement('a'); a.href = (URL.createObjectURL ? URL.createObjectURL(blob) : '')
+          a.download = 'coraline-eats-backup.json'; a.click()
+        }}>⬆ Export</button>
+        <label className="cta cta--ghost">⬇ Import
+          <input type="file" accept="application/json" hidden onChange={async (e) => {
+            const file = e.target.files[0]; if (!file) return
+            importData(await file.text()); window.location.reload()
+          }} />
+        </label>
       </div>
       <div className="browse__grid">
         {shown.map((r) => (
