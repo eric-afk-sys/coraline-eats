@@ -1,0 +1,3962 @@
+[
+  {
+    "id": "miso-salmon-soup",
+    "name": "Miso Salmon Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Japanese",
+    "mainIngredient": "Fish",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Tired",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Salmon",
+      "Miso paste",
+      "Tofu",
+      "Scallion",
+      "Dashi stock"
+    ],
+    "steps": [
+      "Heat dashi stock until simmering.",
+      "Whisk in miso paste and add tofu.",
+      "Add salmon and simmer 6 minutes.",
+      "Top with scallion and serve."
+    ]
+  },
+  {
+    "id": "ginger-chicken-congee",
+    "name": "Ginger Chicken Congee",
+    "photoUrl": "https://images.unsplash.com/photo-1516684669134-de6f7c473a2a?w=500&q=70",
+    "emoji": "🥣",
+    "cuisine": "Chinese",
+    "mainIngredient": "Chicken",
+    "timeMin": 40,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Cozy",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Rice",
+      "Chicken thigh",
+      "Ginger",
+      "Scallion",
+      "White pepper"
+    ],
+    "steps": [
+      "Simmer rice with plenty of water for 30 minutes, stirring.",
+      "Add shredded chicken and ginger.",
+      "Cook 10 minutes until creamy.",
+      "Season and garnish with scallion."
+    ]
+  },
+  {
+    "id": "sesame-tofu-bowl",
+    "name": "Sesame Tofu Bowl",
+    "photoUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70",
+    "emoji": "🥗",
+    "cuisine": "Japanese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Firm tofu",
+      "Brown rice",
+      "Edamame",
+      "Sesame dressing",
+      "Cucumber"
+    ],
+    "steps": [
+      "Cook rice and let cool slightly.",
+      "Pan-fry tofu cubes until golden.",
+      "Assemble bowl with edamame and cucumber.",
+      "Drizzle with sesame dressing."
+    ]
+  },
+  {
+    "id": "spicy-beef-noodles",
+    "name": "Spicy Beef Noodles",
+    "photoUrl": "https://images.unsplash.com/photo-1552611052-33e04de081de?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Chinese",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 35,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Wheat noodles",
+      "Beef shank",
+      "Chili bean paste",
+      "Bok choy",
+      "Star anise"
+    ],
+    "steps": [
+      "Braise beef with spices for 1 hour.",
+      "Cook noodles until al dente.",
+      "Blanch bok choy.",
+      "Assemble and ladle hot broth over."
+    ]
+  },
+  {
+    "id": "lemon-garlic-shrimp-pasta",
+    "name": "Lemon Garlic Shrimp Pasta",
+    "photoUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&q=70",
+    "emoji": "🍝",
+    "cuisine": "Italian",
+    "mainIngredient": "Seafood",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Romantic",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Sour",
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Spaghetti",
+      "Shrimp",
+      "Garlic",
+      "Lemon",
+      "Parsley"
+    ],
+    "steps": [
+      "Boil pasta until al dente.",
+      "Saute garlic and shrimp in olive oil.",
+      "Add lemon juice and zest.",
+      "Toss with pasta and parsley."
+    ]
+  },
+  {
+    "id": "thai-basil-chicken",
+    "name": "Thai Basil Chicken",
+    "photoUrl": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500&q=70",
+    "emoji": "🌶",
+    "cuisine": "Thai",
+    "mainIngredient": "Chicken",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Chicken mince",
+      "Thai basil",
+      "Birds eye chili",
+      "Garlic",
+      "Jasmine rice"
+    ],
+    "steps": [
+      "Fry garlic and chili until fragrant.",
+      "Add chicken mince and stir-fry.",
+      "Season with soy and fish sauce.",
+      "Fold in basil and serve over rice."
+    ]
+  },
+  {
+    "id": "margherita-pizza",
+    "name": "Margherita Pizza",
+    "photoUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500&q=70",
+    "emoji": "🍕",
+    "cuisine": "Italian",
+    "mainIngredient": "Veggie",
+    "timeMin": 30,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Pizza dough",
+      "Tomato sauce",
+      "Mozzarella",
+      "Basil",
+      "Olive oil"
+    ],
+    "steps": [
+      "Stretch dough onto a tray.",
+      "Spread sauce and top with mozzarella.",
+      "Bake at high heat 10 minutes.",
+      "Finish with fresh basil and oil."
+    ]
+  },
+  {
+    "id": "korean-bibimbap",
+    "name": "Korean Bibimbap",
+    "photoUrl": "https://images.unsplash.com/photo-1553163147-622ab57be1c7?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Korean",
+    "mainIngredient": "Veggie",
+    "timeMin": 35,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Rice",
+      "Spinach",
+      "Carrot",
+      "Egg",
+      "Gochujang"
+    ],
+    "steps": [
+      "Cook rice and arrange in a bowl.",
+      "Saute each vegetable separately.",
+      "Fry an egg sunny side up.",
+      "Top with gochujang and mix before eating."
+    ]
+  },
+  {
+    "id": "classic-beef-burger",
+    "name": "Classic Beef Burger",
+    "photoUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=70",
+    "emoji": "🍔",
+    "cuisine": "Western",
+    "mainIngredient": "Beef",
+    "timeMin": 25,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Beef patty",
+      "Burger bun",
+      "Cheddar",
+      "Lettuce",
+      "Tomato"
+    ],
+    "steps": [
+      "Season and sear the patty 3 minutes per side.",
+      "Melt cheddar on top.",
+      "Toast the bun lightly.",
+      "Assemble with lettuce and tomato."
+    ]
+  },
+  {
+    "id": "japanese-tamago-rice",
+    "name": "Tamago Rice Bowl",
+    "photoUrl": "https://images.unsplash.com/photo-1582450871972-ab5ca641643d?w=500&q=70",
+    "emoji": "🍳",
+    "cuisine": "Japanese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 15,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Light"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Rice",
+      "Egg",
+      "Soy sauce",
+      "Scallion",
+      "Sesame oil"
+    ],
+    "steps": [
+      "Cook fresh rice.",
+      "Beat egg with soy sauce.",
+      "Soft-scramble the egg.",
+      "Spoon over rice and add scallion."
+    ]
+  },
+  {
+    "id": "tom-yum-soup",
+    "name": "Tom Yum Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Thai",
+    "mainIngredient": "Seafood",
+    "timeMin": 30,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Stressed",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Shrimp",
+      "Lemongrass",
+      "Lime",
+      "Mushroom",
+      "Chili"
+    ],
+    "steps": [
+      "Simmer lemongrass and chili in stock.",
+      "Add mushrooms and shrimp.",
+      "Season with lime and fish sauce.",
+      "Serve hot with cilantro."
+    ]
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "Mapo Tofu",
+    "photoUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=500&q=70",
+    "emoji": "🌶",
+    "cuisine": "Chinese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Soft tofu",
+      "Pork mince",
+      "Doubanjiang",
+      "Sichuan pepper",
+      "Scallion"
+    ],
+    "steps": [
+      "Fry pork mince until crisp.",
+      "Add doubanjiang and stock.",
+      "Slide in tofu cubes and simmer.",
+      "Finish with Sichuan pepper and scallion."
+    ]
+  },
+  {
+    "id": "caprese-salad",
+    "name": "Caprese Salad",
+    "photoUrl": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=500&q=70",
+    "emoji": "🥗",
+    "cuisine": "Italian",
+    "mainIngredient": "Veggie",
+    "timeMin": 10,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Light",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Tomato",
+      "Fresh mozzarella",
+      "Basil",
+      "Olive oil",
+      "Balsamic"
+    ],
+    "steps": [
+      "Slice tomato and mozzarella.",
+      "Layer with basil leaves.",
+      "Drizzle with oil and balsamic.",
+      "Season with salt and pepper."
+    ]
+  },
+  {
+    "id": "chicken-katsu-curry",
+    "name": "Chicken Katsu Curry",
+    "photoUrl": "https://images.unsplash.com/photo-1604908554049-7c3c2c1c0c0c?w=500&q=70",
+    "emoji": "🍛",
+    "cuisine": "Japanese",
+    "mainIngredient": "Chicken",
+    "timeMin": 40,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Craving",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken breast",
+      "Panko",
+      "Curry roux",
+      "Rice",
+      "Onion"
+    ],
+    "steps": [
+      "Bread chicken in panko and fry until golden.",
+      "Simmer onion with curry roux.",
+      "Cook rice.",
+      "Slice katsu and serve over rice with curry."
+    ]
+  },
+  {
+    "id": "pad-thai",
+    "name": "Pad Thai",
+    "photoUrl": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Thai",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sour",
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Rice noodles",
+      "Shrimp",
+      "Egg",
+      "Tamarind",
+      "Peanuts"
+    ],
+    "steps": [
+      "Soak rice noodles until pliable.",
+      "Stir-fry shrimp and egg.",
+      "Add noodles and tamarind sauce.",
+      "Top with crushed peanuts and lime."
+    ]
+  },
+  {
+    "id": "beef-bulgogi",
+    "name": "Beef Bulgogi",
+    "photoUrl": "https://images.unsplash.com/photo-1583224994076-ae951d3f6e9a?w=500&q=70",
+    "emoji": "🥩",
+    "cuisine": "Korean",
+    "mainIngredient": "Beef",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Thin beef",
+      "Soy sauce",
+      "Pear",
+      "Garlic",
+      "Sesame oil"
+    ],
+    "steps": [
+      "Marinate beef in soy, pear and garlic.",
+      "Sear over high heat.",
+      "Cook until caramelized.",
+      "Serve with rice and lettuce wraps."
+    ]
+  },
+  {
+    "id": "creamy-mushroom-risotto",
+    "name": "Creamy Mushroom Risotto",
+    "photoUrl": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=500&q=70",
+    "emoji": "🍚",
+    "cuisine": "Italian",
+    "mainIngredient": "Veggie",
+    "timeMin": 40,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Arborio rice",
+      "Mushroom",
+      "Parmesan",
+      "White wine",
+      "Stock"
+    ],
+    "steps": [
+      "Saute mushrooms and set aside.",
+      "Toast rice, then add wine.",
+      "Add stock ladle by ladle, stirring.",
+      "Stir in parmesan and mushrooms."
+    ]
+  },
+  {
+    "id": "egg-fried-rice",
+    "name": "Egg Fried Rice",
+    "photoUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&q=70",
+    "emoji": "🍚",
+    "cuisine": "Chinese",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 15,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Tired",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Cold rice",
+      "Egg",
+      "Peas",
+      "Scallion",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Scramble egg in a hot wok.",
+      "Add cold rice and break up.",
+      "Toss with peas and soy sauce.",
+      "Finish with scallion."
+    ]
+  },
+  {
+    "id": "grilled-salmon-asparagus",
+    "name": "Grilled Salmon and Asparagus",
+    "photoUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&q=70",
+    "emoji": "🐟",
+    "cuisine": "Western",
+    "mainIngredient": "Fish",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Salmon fillet",
+      "Asparagus",
+      "Lemon",
+      "Olive oil",
+      "Dill"
+    ],
+    "steps": [
+      "Season salmon and asparagus with oil.",
+      "Grill salmon 4 minutes per side.",
+      "Grill asparagus until tender.",
+      "Squeeze lemon and scatter dill."
+    ]
+  },
+  {
+    "id": "korean-kimchi-stew",
+    "name": "Kimchi Stew",
+    "photoUrl": "https://images.unsplash.com/photo-1583224964978-2257b960c3d3?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Korean",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 30,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Stressed",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Aged kimchi",
+      "Tofu",
+      "Pork belly",
+      "Gochugaru",
+      "Scallion"
+    ],
+    "steps": [
+      "Saute pork and kimchi.",
+      "Add water and gochugaru.",
+      "Simmer 15 minutes.",
+      "Add tofu and scallion before serving."
+    ]
+  },
+  {
+    "id": "caesar-salad",
+    "name": "Chicken Caesar Salad",
+    "photoUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=500&q=70",
+    "emoji": "🥗",
+    "cuisine": "Western",
+    "mainIngredient": "Chicken",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Romaine",
+      "Grilled chicken",
+      "Croutons",
+      "Parmesan",
+      "Caesar dressing"
+    ],
+    "steps": [
+      "Chop romaine and toss with dressing.",
+      "Slice grilled chicken.",
+      "Add croutons and parmesan.",
+      "Top with chicken and serve."
+    ]
+  },
+  {
+    "id": "vegetable-stir-fry",
+    "name": "Garlic Vegetable Stir-Fry",
+    "photoUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=70",
+    "emoji": "🥦",
+    "cuisine": "Chinese",
+    "mainIngredient": "Veggie",
+    "timeMin": 15,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Broccoli",
+      "Bell pepper",
+      "Garlic",
+      "Carrot",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Heat oil and fry garlic.",
+      "Add hard vegetables first.",
+      "Toss with soy sauce.",
+      "Stir-fry until crisp-tender."
+    ]
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti Bolognese",
+    "photoUrl": "https://images.unsplash.com/photo-1622973536968-3ead9e780960?w=500&q=70",
+    "emoji": "🍝",
+    "cuisine": "Italian",
+    "mainIngredient": "Beef",
+    "timeMin": 45,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Spaghetti",
+      "Beef mince",
+      "Tomato",
+      "Onion",
+      "Carrot"
+    ],
+    "steps": [
+      "Brown beef with onion and carrot.",
+      "Add tomato and simmer 30 minutes.",
+      "Cook spaghetti al dente.",
+      "Toss together and serve."
+    ]
+  },
+  {
+    "id": "teriyaki-chicken-bowl",
+    "name": "Teriyaki Chicken Bowl",
+    "photoUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=70",
+    "emoji": "🍗",
+    "cuisine": "Japanese",
+    "mainIngredient": "Chicken",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken thigh",
+      "Soy sauce",
+      "Mirin",
+      "Rice",
+      "Broccoli"
+    ],
+    "steps": [
+      "Pan-fry chicken until golden.",
+      "Add soy and mirin to glaze.",
+      "Steam broccoli.",
+      "Slice chicken over rice with broccoli."
+    ]
+  },
+  {
+    "id": "green-curry-chicken",
+    "name": "Green Curry Chicken",
+    "photoUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=500&q=70",
+    "emoji": "🍛",
+    "cuisine": "Thai",
+    "mainIngredient": "Chicken",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken",
+      "Green curry paste",
+      "Coconut milk",
+      "Eggplant",
+      "Thai basil"
+    ],
+    "steps": [
+      "Fry curry paste in a little oil.",
+      "Add coconut milk and chicken.",
+      "Simmer with eggplant.",
+      "Finish with basil and serve with rice."
+    ]
+  },
+  {
+    "id": "shakshuka",
+    "name": "Shakshuka",
+    "photoUrl": "https://images.unsplash.com/photo-1590412200988-a436970781fa?w=500&q=70",
+    "emoji": "🍳",
+    "cuisine": "Western",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Spicy"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Egg",
+      "Tomato",
+      "Bell pepper",
+      "Onion",
+      "Paprika"
+    ],
+    "steps": [
+      "Saute onion and pepper.",
+      "Add tomato and paprika; simmer.",
+      "Make wells and crack in eggs.",
+      "Cover and cook until eggs set."
+    ]
+  },
+  {
+    "id": "japchae-noodles",
+    "name": "Japchae Glass Noodles",
+    "photoUrl": "https://images.unsplash.com/photo-1612927601601-6638404737ce?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Korean",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 35,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Sweet potato noodles",
+      "Spinach",
+      "Carrot",
+      "Beef",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Boil glass noodles and drain.",
+      "Stir-fry beef and vegetables.",
+      "Toss everything with soy and sesame.",
+      "Serve warm or at room temperature."
+    ]
+  },
+  {
+    "id": "tomato-basil-soup",
+    "name": "Tomato Basil Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 30,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Tired",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Light",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Tomato",
+      "Onion",
+      "Garlic",
+      "Basil",
+      "Vegetable stock"
+    ],
+    "steps": [
+      "Saute onion and garlic.",
+      "Add tomato and stock; simmer.",
+      "Blend until smooth.",
+      "Stir in basil and serve."
+    ]
+  },
+  {
+    "id": "sushi-handrolls",
+    "name": "Salmon Avocado Handrolls",
+    "photoUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500&q=70",
+    "emoji": "🍣",
+    "cuisine": "Japanese",
+    "mainIngredient": "Fish",
+    "timeMin": 30,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Romantic",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Sushi rice",
+      "Nori",
+      "Salmon",
+      "Avocado",
+      "Cucumber"
+    ],
+    "steps": [
+      "Season cooked rice with vinegar.",
+      "Lay rice on nori sheets.",
+      "Add salmon, avocado and cucumber.",
+      "Roll into cones and serve."
+    ]
+  },
+  {
+    "id": "chili-con-carne",
+    "name": "Chili Con Carne",
+    "photoUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=500&q=71",
+    "emoji": "🌶",
+    "cuisine": "Western",
+    "mainIngredient": "Beef",
+    "timeMin": 45,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+",
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Beef mince",
+      "Kidney beans",
+      "Tomato",
+      "Chili powder",
+      "Onion"
+    ],
+    "steps": [
+      "Brown beef with onion.",
+      "Add chili powder and tomato.",
+      "Stir in beans and simmer 30 minutes.",
+      "Serve with rice or bread."
+    ]
+  },
+  {
+    "id": "vietnamese-beef-pho",
+    "name": "Thai Beef Noodle Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc44?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Thai",
+    "mainIngredient": "Beef",
+    "timeMin": 50,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Cozy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Light"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Rice noodles",
+      "Beef slices",
+      "Star anise",
+      "Ginger",
+      "Herbs"
+    ],
+    "steps": [
+      "Simmer broth with spices and ginger.",
+      "Cook rice noodles.",
+      "Place raw beef slices over noodles.",
+      "Pour hot broth and add herbs."
+    ]
+  },
+  {
+    "id": "caprese-pasta-salad",
+    "name": "Caprese Pasta Salad",
+    "photoUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500&q=70",
+    "emoji": "🍝",
+    "cuisine": "Italian",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Light",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Pasta",
+      "Cherry tomato",
+      "Mozzarella pearls",
+      "Basil",
+      "Olive oil"
+    ],
+    "steps": [
+      "Boil pasta and cool.",
+      "Halve tomatoes and mozzarella.",
+      "Toss with basil and oil.",
+      "Chill before serving."
+    ]
+  },
+  {
+    "id": "garlic-butter-scallops",
+    "name": "Garlic Butter Scallops",
+    "photoUrl": "https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=500&q=70",
+    "emoji": "🦪",
+    "cuisine": "Western",
+    "mainIngredient": "Seafood",
+    "timeMin": 15,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Romantic",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Winter",
+      "Spring"
+    ],
+    "ingredients": [
+      "Scallops",
+      "Butter",
+      "Garlic",
+      "Lemon",
+      "Parsley"
+    ],
+    "steps": [
+      "Pat scallops dry and season.",
+      "Sear in hot butter 2 minutes per side.",
+      "Add garlic and lemon.",
+      "Spoon butter over and garnish with parsley."
+    ]
+  },
+  {
+    "id": "crispy-honey-chicken",
+    "name": "Crispy Honey Chicken",
+    "photoUrl": "https://images.unsplash.com/photo-1604908176997-aaaaaaa1?w=500&q=70",
+    "emoji": "🍗",
+    "cuisine": "Chinese",
+    "mainIngredient": "Chicken",
+    "timeMin": 35,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken thigh",
+      "Cornstarch",
+      "Honey",
+      "Soy sauce",
+      "Sesame"
+    ],
+    "steps": [
+      "Coat chicken in cornstarch and fry.",
+      "Mix honey and soy into a sauce.",
+      "Toss crispy chicken in the sauce.",
+      "Sprinkle with sesame seeds."
+    ]
+  },
+  {
+    "id": "veggie-buddha-bowl",
+    "name": "Veggie Buddha Bowl",
+    "photoUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefe?w=500&q=70",
+    "emoji": "🥗",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Quinoa",
+      "Chickpeas",
+      "Kale",
+      "Sweet potato",
+      "Tahini"
+    ],
+    "steps": [
+      "Roast sweet potato and chickpeas.",
+      "Cook quinoa.",
+      "Massage kale with oil.",
+      "Assemble and drizzle with tahini."
+    ]
+  },
+  {
+    "id": "udon-noodle-soup",
+    "name": "Udon Noodle Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1618841557871-b4664fbf0cb3?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Japanese",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Tired",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Udon noodles",
+      "Dashi",
+      "Egg",
+      "Scallion",
+      "Tofu"
+    ],
+    "steps": [
+      "Heat dashi broth.",
+      "Cook udon until soft.",
+      "Slip in an egg to poach.",
+      "Top with scallion and tofu."
+    ]
+  },
+  {
+    "id": "pesto-gnocchi",
+    "name": "Pesto Gnocchi",
+    "photoUrl": "https://images.unsplash.com/photo-1587740908075-9e245070dfaa?w=500&q=70",
+    "emoji": "🥟",
+    "cuisine": "Italian",
+    "mainIngredient": "Veggie",
+    "timeMin": 20,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Potato gnocchi",
+      "Basil pesto",
+      "Parmesan",
+      "Pine nuts",
+      "Cherry tomato"
+    ],
+    "steps": [
+      "Boil gnocchi until they float.",
+      "Toss with pesto.",
+      "Add cherry tomatoes.",
+      "Top with parmesan and pine nuts."
+    ]
+  },
+  {
+    "id": "korean-fried-chicken",
+    "name": "Korean Fried Chicken",
+    "photoUrl": "https://images.unsplash.com/photo-1575932444877-5106bee2a599?w=500&q=70",
+    "emoji": "🍗",
+    "cuisine": "Korean",
+    "mainIngredient": "Chicken",
+    "timeMin": 40,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Summer",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Chicken wings",
+      "Potato starch",
+      "Gochujang",
+      "Honey",
+      "Garlic"
+    ],
+    "steps": [
+      "Coat wings in starch and double-fry.",
+      "Simmer gochujang, honey and garlic.",
+      "Toss wings in the glaze.",
+      "Serve immediately while crisp."
+    ]
+  },
+  {
+    "id": "tofu-pad-see-ew",
+    "name": "Tofu Pad See Ew",
+    "photoUrl": "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Thai",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Wide rice noodles",
+      "Tofu",
+      "Egg",
+      "Chinese broccoli",
+      "Dark soy"
+    ],
+    "steps": [
+      "Fry tofu until golden.",
+      "Push aside and scramble egg.",
+      "Add noodles and dark soy.",
+      "Toss with greens and serve."
+    ]
+  },
+  {
+    "id": "baked-cod-herbs",
+    "name": "Herb Baked Cod",
+    "photoUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=500&q=70",
+    "emoji": "🐟",
+    "cuisine": "Western",
+    "mainIngredient": "Fish",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Winter"
+    ],
+    "ingredients": [
+      "Cod fillet",
+      "Lemon",
+      "Garlic",
+      "Thyme",
+      "Olive oil"
+    ],
+    "steps": [
+      "Place cod on a lined tray.",
+      "Top with garlic, thyme and lemon.",
+      "Drizzle with oil.",
+      "Bake 15 minutes until flaky."
+    ]
+  },
+  {
+    "id": "dan-dan-noodles",
+    "name": "Dan Dan Noodles",
+    "photoUrl": "https://images.unsplash.com/photo-1552611052-33e04de081df?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Chinese",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 25,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Craving",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Wheat noodles",
+      "Pork mince",
+      "Chili oil",
+      "Sesame paste",
+      "Scallion"
+    ],
+    "steps": [
+      "Fry pork until crisp.",
+      "Mix chili oil and sesame paste in bowls.",
+      "Cook noodles and add to bowls.",
+      "Top with pork and scallion."
+    ]
+  },
+  {
+    "id": "eggplant-parmesan",
+    "name": "Eggplant Parmesan",
+    "photoUrl": "https://images.unsplash.com/photo-1629115916087-7e8c5d4c6d8e?w=500&q=70",
+    "emoji": "🍆",
+    "cuisine": "Italian",
+    "mainIngredient": "Veggie",
+    "timeMin": 50,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Eggplant",
+      "Tomato sauce",
+      "Mozzarella",
+      "Parmesan",
+      "Breadcrumbs"
+    ],
+    "steps": [
+      "Slice and bake eggplant.",
+      "Layer with sauce and cheese.",
+      "Repeat layers in a dish.",
+      "Bake until bubbling."
+    ]
+  },
+  {
+    "id": "miso-glazed-eggplant",
+    "name": "Miso Glazed Eggplant",
+    "photoUrl": "https://images.unsplash.com/photo-1633478062482-790e3b5b5e0a?w=500&q=70",
+    "emoji": "🍆",
+    "cuisine": "Japanese",
+    "mainIngredient": "Veggie",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Eggplant",
+      "Miso",
+      "Mirin",
+      "Sugar",
+      "Sesame"
+    ],
+    "steps": [
+      "Halve and score eggplant.",
+      "Roast until soft.",
+      "Brush with miso glaze.",
+      "Broil briefly and add sesame."
+    ]
+  },
+  {
+    "id": "steak-frites",
+    "name": "Steak Frites",
+    "photoUrl": "https://images.unsplash.com/photo-1546964124-0cce460f38ef?w=500&q=70",
+    "emoji": "🥩",
+    "cuisine": "Western",
+    "mainIngredient": "Beef",
+    "timeMin": 30,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Romantic",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Steak",
+      "Potato",
+      "Butter",
+      "Garlic",
+      "Rosemary"
+    ],
+    "steps": [
+      "Fry potato into crisp fries.",
+      "Sear steak to your liking.",
+      "Baste with butter and garlic.",
+      "Rest steak and serve with fries."
+    ]
+  },
+  {
+    "id": "sweet-sour-pork",
+    "name": "Sweet and Sour Pork",
+    "photoUrl": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&q=70",
+    "emoji": "🍖",
+    "cuisine": "Chinese",
+    "mainIngredient": "Beef",
+    "timeMin": 35,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Pork",
+      "Pineapple",
+      "Bell pepper",
+      "Ketchup",
+      "Vinegar"
+    ],
+    "steps": [
+      "Coat and fry pork until crisp.",
+      "Stir-fry pepper and pineapple.",
+      "Add sweet and sour sauce.",
+      "Toss pork through and serve."
+    ]
+  },
+  {
+    "id": "thai-mango-salad",
+    "name": "Thai Green Mango Salad",
+    "photoUrl": "https://images.unsplash.com/photo-1604908554007-9b3e7d1d4e8c?w=500&q=70",
+    "emoji": "🥭",
+    "cuisine": "Thai",
+    "mainIngredient": "Veggie",
+    "timeMin": 15,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sour",
+      "Spicy"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Green mango",
+      "Chili",
+      "Lime",
+      "Peanuts",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Shred green mango.",
+      "Pound chili with lime and fish sauce.",
+      "Toss mango in dressing.",
+      "Top with crushed peanuts."
+    ]
+  },
+  {
+    "id": "french-omelette",
+    "name": "Classic French Omelette",
+    "photoUrl": "https://images.unsplash.com/photo-1612240498936-65f5101365d2?w=500&q=70",
+    "emoji": "🍳",
+    "cuisine": "Western",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 10,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Eggs",
+      "Butter",
+      "Chives",
+      "Cheese",
+      "Salt"
+    ],
+    "steps": [
+      "Beat eggs with salt.",
+      "Melt butter in a nonstick pan.",
+      "Stir gently then let set.",
+      "Fold with cheese and chives."
+    ]
+  },
+  {
+    "id": "bibim-naengmyeon",
+    "name": "Spicy Cold Noodles",
+    "photoUrl": "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Korean",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Buckwheat noodles",
+      "Gochujang",
+      "Cucumber",
+      "Egg",
+      "Pear"
+    ],
+    "steps": [
+      "Boil noodles and rinse cold.",
+      "Mix spicy gochujang sauce.",
+      "Toss noodles in the sauce.",
+      "Top with cucumber, pear and egg."
+    ]
+  },
+  {
+    "id": "minestrone-soup",
+    "name": "Minestrone Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1604908176997-bbbbbb2?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Italian",
+    "mainIngredient": "Veggie",
+    "timeMin": 40,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Tired",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Beans",
+      "Zucchini",
+      "Tomato",
+      "Pasta",
+      "Carrot"
+    ],
+    "steps": [
+      "Saute carrot and zucchini.",
+      "Add tomato and stock.",
+      "Stir in beans and pasta.",
+      "Simmer until pasta is tender."
+    ]
+  },
+  {
+    "id": "salmon-poke-bowl",
+    "name": "Salmon Poke Bowl",
+    "photoUrl": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?w=500&q=70",
+    "emoji": "🍣",
+    "cuisine": "Japanese",
+    "mainIngredient": "Fish",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Sushi rice",
+      "Raw salmon",
+      "Avocado",
+      "Edamame",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Cube salmon and marinate in soy.",
+      "Cook and cool rice.",
+      "Arrange salmon over rice.",
+      "Add avocado and edamame."
+    ]
+  },
+  {
+    "id": "butter-chicken",
+    "name": "Butter Chicken",
+    "photoUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=70",
+    "emoji": "🍛",
+    "cuisine": "Western",
+    "mainIngredient": "Chicken",
+    "timeMin": 40,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken",
+      "Tomato",
+      "Cream",
+      "Butter",
+      "Garam masala"
+    ],
+    "steps": [
+      "Sear marinated chicken.",
+      "Simmer tomato with spices.",
+      "Stir in butter and cream.",
+      "Add chicken and serve with rice."
+    ]
+  },
+  {
+    "id": "hot-and-sour-soup",
+    "name": "Hot and Sour Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1547928576-b822bc410bdf?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Chinese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Stressed",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Tofu",
+      "Mushroom",
+      "Egg",
+      "Vinegar",
+      "White pepper"
+    ],
+    "steps": [
+      "Simmer mushroom in stock.",
+      "Add tofu, vinegar and pepper.",
+      "Stream in beaten egg.",
+      "Thicken slightly and serve."
+    ]
+  },
+  {
+    "id": "prawn-aglio-olio",
+    "name": "Prawn Aglio Olio",
+    "photoUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a45d9?w=500&q=70",
+    "emoji": "🍝",
+    "cuisine": "Italian",
+    "mainIngredient": "Seafood",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Romantic",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Spicy"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Spaghetti",
+      "Prawns",
+      "Garlic",
+      "Chili flakes",
+      "Olive oil"
+    ],
+    "steps": [
+      "Cook pasta al dente.",
+      "Gently fry garlic and chili in oil.",
+      "Add prawns until pink.",
+      "Toss pasta with a splash of pasta water."
+    ]
+  },
+  {
+    "id": "yangzhou-fried-rice",
+    "name": "Yangzhou Fried Rice",
+    "photoUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb85c?w=500&q=70",
+    "emoji": "🍚",
+    "cuisine": "Chinese",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Cold rice",
+      "Shrimp",
+      "Egg",
+      "Ham",
+      "Peas"
+    ],
+    "steps": [
+      "Scramble egg and set aside.",
+      "Stir-fry shrimp and ham.",
+      "Add rice and peas.",
+      "Fold egg back in and season."
+    ]
+  },
+  {
+    "id": "caprese-stuffed-chicken",
+    "name": "Caprese Stuffed Chicken",
+    "photoUrl": "https://images.unsplash.com/photo-1604908176997-cccccc3?w=500&q=70",
+    "emoji": "🍗",
+    "cuisine": "Italian",
+    "mainIngredient": "Chicken",
+    "timeMin": 35,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Romantic",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Chicken breast",
+      "Mozzarella",
+      "Tomato",
+      "Basil",
+      "Balsamic"
+    ],
+    "steps": [
+      "Slice a pocket into chicken.",
+      "Stuff with mozzarella and tomato.",
+      "Sear then bake through.",
+      "Drizzle with balsamic glaze."
+    ]
+  },
+  {
+    "id": "vegetable-tempura",
+    "name": "Vegetable Tempura",
+    "photoUrl": "https://images.unsplash.com/photo-1615361200141-f45040f367be?w=500&q=70",
+    "emoji": "🍤",
+    "cuisine": "Japanese",
+    "mainIngredient": "Veggie",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Sweet potato",
+      "Pumpkin",
+      "Green beans",
+      "Tempura flour",
+      "Soy dip"
+    ],
+    "steps": [
+      "Make a cold tempura batter.",
+      "Dip vegetables lightly.",
+      "Fry until crisp and pale gold.",
+      "Serve with soy dipping sauce."
+    ]
+  },
+  {
+    "id": "lamb-gyro-wrap",
+    "name": "Lamb Gyro Wrap",
+    "photoUrl": "https://images.unsplash.com/photo-1530469912745-a215c6b256ea?w=500&q=70",
+    "emoji": "🌯",
+    "cuisine": "Western",
+    "mainIngredient": "Beef",
+    "timeMin": 30,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Lamb",
+      "Pita",
+      "Tzatziki",
+      "Tomato",
+      "Onion"
+    ],
+    "steps": [
+      "Season and grill lamb.",
+      "Warm the pita.",
+      "Spread tzatziki.",
+      "Fill with lamb, tomato and onion."
+    ]
+  },
+  {
+    "id": "soba-noodle-salad",
+    "name": "Chilled Soba Salad",
+    "photoUrl": "https://images.unsplash.com/photo-1607301405390-d831c242f59b?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Japanese",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Soba noodles",
+      "Cucumber",
+      "Carrot",
+      "Sesame",
+      "Soy dressing"
+    ],
+    "steps": [
+      "Boil soba and rinse cold.",
+      "Julienne the vegetables.",
+      "Toss with soy sesame dressing.",
+      "Chill before serving."
+    ]
+  },
+  {
+    "id": "clam-linguine",
+    "name": "Clam Linguine",
+    "photoUrl": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?w=500&q=70",
+    "emoji": "🍝",
+    "cuisine": "Italian",
+    "mainIngredient": "Seafood",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Romantic",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Light"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Linguine",
+      "Clams",
+      "White wine",
+      "Garlic",
+      "Parsley"
+    ],
+    "steps": [
+      "Cook linguine al dente.",
+      "Steam clams with wine and garlic.",
+      "Toss pasta with the clam juices.",
+      "Finish with parsley."
+    ]
+  },
+  {
+    "id": "kung-pao-chicken",
+    "name": "Kung Pao Chicken",
+    "photoUrl": "https://images.unsplash.com/photo-1525755662778-989d0524087f?w=500&q=70",
+    "emoji": "🌶",
+    "cuisine": "Chinese",
+    "mainIngredient": "Chicken",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory",
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken",
+      "Peanuts",
+      "Dried chili",
+      "Scallion",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Stir-fry chicken until golden.",
+      "Add dried chili and scallion.",
+      "Pour in the savory sauce.",
+      "Toss with peanuts and serve."
+    ]
+  },
+  {
+    "id": "greek-salad",
+    "name": "Greek Salad",
+    "photoUrl": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&q=70",
+    "emoji": "🥗",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 15,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Light",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Cucumber",
+      "Tomato",
+      "Feta",
+      "Olives",
+      "Red onion"
+    ],
+    "steps": [
+      "Chop cucumber and tomato.",
+      "Add olives and red onion.",
+      "Top with feta.",
+      "Dress with oil and oregano."
+    ]
+  },
+  {
+    "id": "massaman-curry-beef",
+    "name": "Massaman Beef Curry",
+    "photoUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70ce?w=500&q=70",
+    "emoji": "🍛",
+    "cuisine": "Thai",
+    "mainIngredient": "Beef",
+    "timeMin": 50,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Beef",
+      "Massaman paste",
+      "Coconut milk",
+      "Potato",
+      "Peanuts"
+    ],
+    "steps": [
+      "Fry curry paste until fragrant.",
+      "Add beef and coconut milk.",
+      "Simmer with potato 40 minutes.",
+      "Scatter peanuts and serve."
+    ]
+  },
+  {
+    "id": "tteokbokki",
+    "name": "Tteokbokki Rice Cakes",
+    "photoUrl": "https://images.unsplash.com/photo-1635363638580-c2809d049eef?w=500&q=70",
+    "emoji": "🌶",
+    "cuisine": "Korean",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Craving",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Rice cakes",
+      "Gochujang",
+      "Fish cake",
+      "Scallion",
+      "Sugar"
+    ],
+    "steps": [
+      "Simmer gochujang sauce.",
+      "Add rice cakes and fish cake.",
+      "Cook until sticky and soft.",
+      "Garnish with scallion."
+    ]
+  },
+  {
+    "id": "chicken-noodle-soup",
+    "name": "Chicken Noodle Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Western",
+    "mainIngredient": "Chicken",
+    "timeMin": 40,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Cozy",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal",
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken",
+      "Egg noodles",
+      "Carrot",
+      "Celery",
+      "Stock"
+    ],
+    "steps": [
+      "Simmer chicken in stock.",
+      "Add carrot and celery.",
+      "Stir in egg noodles.",
+      "Shred chicken back in and serve."
+    ]
+  },
+  {
+    "id": "agedashi-tofu",
+    "name": "Agedashi Tofu",
+    "photoUrl": "https://images.unsplash.com/photo-1607330289024-1535c6b4e1c1?w=500&q=70",
+    "emoji": "🍢",
+    "cuisine": "Japanese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Soft tofu",
+      "Potato starch",
+      "Dashi",
+      "Soy sauce",
+      "Daikon"
+    ],
+    "steps": [
+      "Coat tofu in starch.",
+      "Fry until lightly crisp.",
+      "Pour over warm dashi broth.",
+      "Top with grated daikon."
+    ]
+  },
+  {
+    "id": "lasagna-bolognese",
+    "name": "Beef Lasagna",
+    "photoUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=500&q=70",
+    "emoji": "🍝",
+    "cuisine": "Italian",
+    "mainIngredient": "Beef",
+    "timeMin": 60,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+",
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Lasagna sheets",
+      "Beef ragu",
+      "Bechamel",
+      "Mozzarella",
+      "Parmesan"
+    ],
+    "steps": [
+      "Layer ragu and pasta sheets.",
+      "Add bechamel between layers.",
+      "Top with cheese.",
+      "Bake until golden and bubbling."
+    ]
+  },
+  {
+    "id": "spicy-tuna-rice",
+    "name": "Spicy Tuna Rice",
+    "photoUrl": "https://images.unsplash.com/photo-1604908554049-7c3c2c1c0d1d?w=500&q=70",
+    "emoji": "🍣",
+    "cuisine": "Korean",
+    "mainIngredient": "Fish",
+    "timeMin": 15,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Canned tuna",
+      "Rice",
+      "Gochujang",
+      "Sesame oil",
+      "Seaweed"
+    ],
+    "steps": [
+      "Mix tuna with gochujang.",
+      "Warm the rice.",
+      "Spoon tuna over rice.",
+      "Add sesame oil and seaweed."
+    ]
+  },
+  {
+    "id": "ratatouille",
+    "name": "Ratatouille",
+    "photoUrl": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?w=500&q=70",
+    "emoji": "🍅",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 45,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Summer",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Eggplant",
+      "Zucchini",
+      "Tomato",
+      "Bell pepper",
+      "Herbs"
+    ],
+    "steps": [
+      "Slice the vegetables thinly.",
+      "Layer over tomato sauce.",
+      "Drizzle with oil and herbs.",
+      "Bake until tender."
+    ]
+  },
+  {
+    "id": "black-pepper-beef",
+    "name": "Black Pepper Beef",
+    "photoUrl": "https://images.unsplash.com/photo-1606850246029-dd00bd5d0f8f?w=500&q=70",
+    "emoji": "🥩",
+    "cuisine": "Chinese",
+    "mainIngredient": "Beef",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Spicy"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Beef strips",
+      "Bell pepper",
+      "Onion",
+      "Black pepper",
+      "Oyster sauce"
+    ],
+    "steps": [
+      "Sear beef strips quickly.",
+      "Stir-fry onion and pepper.",
+      "Add black pepper and oyster sauce.",
+      "Toss together and serve hot."
+    ]
+  },
+  {
+    "id": "panang-curry-tofu",
+    "name": "Panang Tofu Curry",
+    "photoUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cf?w=500&q=70",
+    "emoji": "🍛",
+    "cuisine": "Thai",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Cozy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Tofu",
+      "Panang paste",
+      "Coconut milk",
+      "Kaffir lime",
+      "Bell pepper"
+    ],
+    "steps": [
+      "Fry panang paste.",
+      "Add coconut milk and tofu.",
+      "Simmer with pepper.",
+      "Finish with lime leaf."
+    ]
+  },
+  {
+    "id": "caprese-avocado-toast",
+    "name": "Avocado Toast",
+    "photoUrl": "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=500&q=70",
+    "emoji": "🥑",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 10,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Sourdough",
+      "Avocado",
+      "Lemon",
+      "Chili flakes",
+      "Egg"
+    ],
+    "steps": [
+      "Toast the sourdough.",
+      "Mash avocado with lemon.",
+      "Spread on toast.",
+      "Top with egg and chili flakes."
+    ]
+  },
+  {
+    "id": "gyudon-beef-bowl",
+    "name": "Gyudon Beef Bowl",
+    "photoUrl": "https://images.unsplash.com/photo-1604908176997-dddddd4?w=500&q=70",
+    "emoji": "🍚",
+    "cuisine": "Japanese",
+    "mainIngredient": "Beef",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Tired",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Thin beef",
+      "Onion",
+      "Dashi",
+      "Soy sauce",
+      "Rice"
+    ],
+    "steps": [
+      "Simmer onion in dashi and soy.",
+      "Add thin beef slices.",
+      "Cook until tender.",
+      "Spoon over hot rice."
+    ]
+  },
+  {
+    "id": "shrimp-fried-rice",
+    "name": "Shrimp Fried Rice",
+    "photoUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb86d?w=500&q=70",
+    "emoji": "🍤",
+    "cuisine": "Chinese",
+    "mainIngredient": "Seafood",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Cold rice",
+      "Shrimp",
+      "Egg",
+      "Peas",
+      "Scallion"
+    ],
+    "steps": [
+      "Scramble egg and remove.",
+      "Stir-fry shrimp.",
+      "Add rice and peas.",
+      "Combine with egg and scallion."
+    ]
+  },
+  {
+    "id": "pumpkin-soup",
+    "name": "Roasted Pumpkin Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=500&q=70",
+    "emoji": "🎃",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 40,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Tired",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Light",
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Pumpkin",
+      "Onion",
+      "Garlic",
+      "Cream",
+      "Stock"
+    ],
+    "steps": [
+      "Roast pumpkin until soft.",
+      "Saute onion and garlic.",
+      "Blend with stock.",
+      "Stir in a little cream."
+    ]
+  },
+  {
+    "id": "bun-cha-pork",
+    "name": "Grilled Pork Vermicelli",
+    "photoUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc45?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Thai",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 35,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sour",
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Rice vermicelli",
+      "Pork",
+      "Fish sauce",
+      "Herbs",
+      "Lime"
+    ],
+    "steps": [
+      "Marinate and grill pork.",
+      "Soak vermicelli noodles.",
+      "Make a tangy dipping sauce.",
+      "Serve with herbs and noodles."
+    ]
+  },
+  {
+    "id": "omurice",
+    "name": "Omurice",
+    "photoUrl": "https://images.unsplash.com/photo-1633864599972-3b6f4e0b4dca?w=500&q=70",
+    "emoji": "🍳",
+    "cuisine": "Japanese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Rice",
+      "Egg",
+      "Ketchup",
+      "Chicken",
+      "Onion"
+    ],
+    "steps": [
+      "Fry chicken rice with ketchup.",
+      "Make a soft thin omelette.",
+      "Drape egg over the rice.",
+      "Finish with more ketchup."
+    ]
+  },
+  {
+    "id": "falafel-bowl",
+    "name": "Falafel Bowl",
+    "photoUrl": "https://images.unsplash.com/photo-1593001874117-c99c800e3eb7?w=500&q=70",
+    "emoji": "🧆",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Light"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Chickpeas",
+      "Parsley",
+      "Cumin",
+      "Garlic",
+      "Tahini"
+    ],
+    "steps": [
+      "Blend chickpeas with herbs.",
+      "Shape and fry falafel.",
+      "Build a bowl with salad.",
+      "Drizzle with tahini sauce."
+    ]
+  },
+  {
+    "id": "galbi-short-ribs",
+    "name": "Galbi Short Ribs",
+    "photoUrl": "https://images.unsplash.com/photo-1588347818133-3c0e9b3a0c0e?w=500&q=70",
+    "emoji": "🥩",
+    "cuisine": "Korean",
+    "mainIngredient": "Beef",
+    "timeMin": 40,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Romantic",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Summer",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Short ribs",
+      "Soy sauce",
+      "Pear",
+      "Garlic",
+      "Sesame"
+    ],
+    "steps": [
+      "Marinate ribs in soy and pear.",
+      "Rest for at least an hour.",
+      "Grill over high heat.",
+      "Serve with lettuce wraps."
+    ]
+  },
+  {
+    "id": "mac-and-cheese",
+    "name": "Mac and Cheese",
+    "photoUrl": "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?w=500&q=70",
+    "emoji": "🧀",
+    "cuisine": "Western",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 30,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Stressed",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Macaroni",
+      "Cheddar",
+      "Milk",
+      "Butter",
+      "Flour"
+    ],
+    "steps": [
+      "Cook macaroni al dente.",
+      "Make a roux with butter and flour.",
+      "Stir in milk and cheddar.",
+      "Combine and bake until golden."
+    ]
+  },
+  {
+    "id": "steamed-sea-bass",
+    "name": "Steamed Sea Bass",
+    "photoUrl": "https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=500&q=70",
+    "emoji": "🐟",
+    "cuisine": "Chinese",
+    "mainIngredient": "Fish",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Sea bass",
+      "Ginger",
+      "Scallion",
+      "Soy sauce",
+      "Cilantro"
+    ],
+    "steps": [
+      "Score the fish and add ginger.",
+      "Steam 10 minutes until flaky.",
+      "Pour over hot soy sauce.",
+      "Top with scallion and sizzling oil."
+    ]
+  },
+  {
+    "id": "caprese-frittata",
+    "name": "Tomato Basil Frittata",
+    "photoUrl": "https://images.unsplash.com/photo-1612240498936-65f5101365d3?w=500&q=70",
+    "emoji": "🍳",
+    "cuisine": "Italian",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Light"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Eggs",
+      "Cherry tomato",
+      "Basil",
+      "Mozzarella",
+      "Onion"
+    ],
+    "steps": [
+      "Beat eggs and add onion.",
+      "Pour into an oven-safe pan.",
+      "Scatter tomato and mozzarella.",
+      "Bake until set."
+    ]
+  },
+  {
+    "id": "larb-chicken",
+    "name": "Chicken Larb",
+    "photoUrl": "https://images.unsplash.com/photo-1604908554007-9b3e7d1d4e9d?w=500&q=70",
+    "emoji": "🥗",
+    "cuisine": "Thai",
+    "mainIngredient": "Chicken",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Chicken mince",
+      "Lime",
+      "Fish sauce",
+      "Mint",
+      "Toasted rice"
+    ],
+    "steps": [
+      "Cook chicken mince.",
+      "Season with lime and fish sauce.",
+      "Toss with herbs and toasted rice.",
+      "Serve in lettuce cups."
+    ]
+  },
+  {
+    "id": "seafood-paella",
+    "name": "Seafood Paella",
+    "photoUrl": "https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=500&q=70",
+    "emoji": "🥘",
+    "cuisine": "Western",
+    "mainIngredient": "Seafood",
+    "timeMin": 50,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Romantic",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Summer",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Rice",
+      "Shrimp",
+      "Mussels",
+      "Saffron",
+      "Peas"
+    ],
+    "steps": [
+      "Toast rice with saffron.",
+      "Add stock and simmer.",
+      "Nestle in the seafood.",
+      "Rest until liquid absorbs."
+    ]
+  },
+  {
+    "id": "dumpling-soup",
+    "name": "Pork Dumpling Soup",
+    "photoUrl": "https://images.unsplash.com/photo-1543826173-1ad6da6b1c4f?w=500&q=70",
+    "emoji": "🥟",
+    "cuisine": "Chinese",
+    "mainIngredient": "Beef",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Cozy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Light"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Pork dumplings",
+      "Bok choy",
+      "Stock",
+      "Ginger",
+      "Scallion"
+    ],
+    "steps": [
+      "Bring ginger stock to a boil.",
+      "Add dumplings and cook.",
+      "Drop in bok choy.",
+      "Serve with scallion."
+    ]
+  },
+  {
+    "id": "caprese-orzo",
+    "name": "Lemon Orzo Salad",
+    "photoUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e602?w=500&q=70",
+    "emoji": "🍋",
+    "cuisine": "Italian",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Sour",
+      "Light"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Orzo",
+      "Lemon",
+      "Cucumber",
+      "Feta",
+      "Dill"
+    ],
+    "steps": [
+      "Boil orzo and cool.",
+      "Whisk lemon dressing.",
+      "Fold in cucumber and feta.",
+      "Finish with dill."
+    ]
+  },
+  {
+    "id": "bingsu-berry",
+    "name": "Berry Bingsu",
+    "photoUrl": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=70",
+    "emoji": "🍧",
+    "cuisine": "Korean",
+    "mainIngredient": "Veggie",
+    "timeMin": 10,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Shaved ice",
+      "Condensed milk",
+      "Strawberry",
+      "Blueberry",
+      "Red bean"
+    ],
+    "steps": [
+      "Shave ice into a bowl.",
+      "Drizzle with condensed milk.",
+      "Pile on the berries.",
+      "Add red bean and serve cold."
+    ]
+  },
+  {
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "photoUrl": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=500&q=70",
+    "emoji": "🍰",
+    "cuisine": "Italian",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 30,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Romantic",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Ladyfingers",
+      "Mascarpone",
+      "Espresso",
+      "Egg",
+      "Cocoa"
+    ],
+    "steps": [
+      "Whip mascarpone with egg and sugar.",
+      "Dip ladyfingers in espresso.",
+      "Layer cream and biscuits.",
+      "Dust with cocoa and chill."
+    ]
+  },
+  {
+    "id": "matcha-pancakes",
+    "name": "Matcha Pancakes",
+    "photoUrl": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&q=70",
+    "emoji": "🥞",
+    "cuisine": "Japanese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 20,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring"
+    ],
+    "ingredients": [
+      "Flour",
+      "Matcha",
+      "Milk",
+      "Egg",
+      "Maple syrup"
+    ],
+    "steps": [
+      "Whisk matcha into the batter.",
+      "Cook pancakes on a griddle.",
+      "Stack them high.",
+      "Drizzle with maple syrup."
+    ]
+  },
+  {
+    "id": "sundubu-jjigae",
+    "name": "Soft Tofu Stew",
+    "photoUrl": "https://images.unsplash.com/photo-1583224964978-2257b960c3d4?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Korean",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 25,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Stressed",
+      "Cozy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal",
+      "Protein"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Silken tofu",
+      "Gochugaru",
+      "Clam",
+      "Egg",
+      "Scallion"
+    ],
+    "steps": [
+      "Fry gochugaru in oil.",
+      "Add stock and clams.",
+      "Spoon in silken tofu.",
+      "Crack an egg on top and serve bubbling."
+    ]
+  },
+  {
+    "id": "banh-mi-chicken",
+    "name": "Chicken Banh Mi",
+    "photoUrl": "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=500&q=70",
+    "emoji": "🥖",
+    "cuisine": "Thai",
+    "mainIngredient": "Chicken",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Sour",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "ingredients": [
+      "Baguette",
+      "Chicken",
+      "Pickled carrot",
+      "Cucumber",
+      "Cilantro"
+    ],
+    "steps": [
+      "Grill seasoned chicken.",
+      "Pickle carrot quickly.",
+      "Fill the baguette.",
+      "Add cucumber and cilantro."
+    ]
+  },
+  {
+    "id": "beef-stew",
+    "name": "Hearty Beef Stew",
+    "photoUrl": "https://images.unsplash.com/photo-1608500218890-c4f9019eltz4?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Western",
+    "mainIngredient": "Beef",
+    "timeMin": 90,
+    "calorieLevel": "high",
+    "moodTags": [
+      "Cozy",
+      "Tired",
+      "Stressed"
+    ],
+    "tasteTags": [
+      "Rich",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein",
+      "Iron+"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Beef chuck",
+      "Potato",
+      "Carrot",
+      "Onion",
+      "Stock"
+    ],
+    "steps": [
+      "Brown the beef chunks.",
+      "Add vegetables and stock.",
+      "Simmer low for 75 minutes.",
+      "Season and serve warm."
+    ]
+  },
+  {
+    "id": "zaru-soba",
+    "name": "Cold Zaru Soba",
+    "photoUrl": "https://images.unsplash.com/photo-1607301405390-d831c242f59c?w=500&q=70",
+    "emoji": "🍜",
+    "cuisine": "Japanese",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 15,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Soba noodles",
+      "Dashi dip",
+      "Nori",
+      "Scallion",
+      "Wasabi"
+    ],
+    "steps": [
+      "Boil soba and rinse cold.",
+      "Arrange on a bamboo mat.",
+      "Prepare the dipping sauce.",
+      "Dip and eat with nori."
+    ]
+  },
+  {
+    "id": "chana-masala",
+    "name": "Chana Masala",
+    "photoUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=70",
+    "emoji": "🍛",
+    "cuisine": "Western",
+    "mainIngredient": "Veggie",
+    "timeMin": 35,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Iron+",
+      "Warming"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chickpeas",
+      "Tomato",
+      "Onion",
+      "Garam masala",
+      "Ginger"
+    ],
+    "steps": [
+      "Saute onion, ginger and garlic.",
+      "Add tomato and spices.",
+      "Stir in chickpeas.",
+      "Simmer until thick."
+    ]
+  },
+  {
+    "id": "strawberry-mochi",
+    "name": "Strawberry Mochi",
+    "photoUrl": "https://images.unsplash.com/photo-1631206753348-db44968fd440?w=500&q=70",
+    "emoji": "🍡",
+    "cuisine": "Japanese",
+    "mainIngredient": "Veggie",
+    "timeMin": 40,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Romantic"
+    ],
+    "tasteTags": [
+      "Sweet"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring"
+    ],
+    "ingredients": [
+      "Glutinous rice flour",
+      "Strawberry",
+      "Red bean paste",
+      "Sugar",
+      "Cornstarch"
+    ],
+    "steps": [
+      "Steam the sweet rice dough.",
+      "Wrap strawberry in bean paste.",
+      "Encase in mochi dough.",
+      "Dust and shape into balls."
+    ]
+  },
+  {
+    "id": "miso-cod-hotpot",
+    "name": "Miso Cod Hotpot",
+    "photoUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a3?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Japanese",
+    "mainIngredient": "Fish",
+    "timeMin": 30,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Cod",
+      "Napa cabbage",
+      "Tofu",
+      "Miso",
+      "Mushroom"
+    ],
+    "steps": [
+      "Simmer a light miso broth.",
+      "Add cabbage and mushroom.",
+      "Slip in cod and tofu.",
+      "Cook gently until just done."
+    ]
+  },
+  {
+    "id": "spicy-squid-stir-fry",
+    "name": "Spicy Squid Stir-Fry",
+    "photoUrl": "https://images.unsplash.com/photo-1559737558-2f5a35f4523c?w=500&q=70",
+    "emoji": "🦑",
+    "cuisine": "Korean",
+    "mainIngredient": "Seafood",
+    "timeMin": 25,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Craving",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer",
+      "Autumn"
+    ],
+    "ingredients": [
+      "Squid",
+      "Gochujang",
+      "Onion",
+      "Carrot",
+      "Scallion"
+    ],
+    "steps": [
+      "Score and slice squid.",
+      "Stir-fry vegetables.",
+      "Add squid and gochujang sauce.",
+      "Cook quickly until tender."
+    ]
+  },
+  {
+    "id": "tom-kha-gai",
+    "name": "Tom Kha Gai",
+    "photoUrl": "https://images.unsplash.com/photo-1548943487-a2e4e43b4854?w=500&q=70",
+    "emoji": "🍲",
+    "cuisine": "Thai",
+    "mainIngredient": "Chicken",
+    "timeMin": 30,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Cozy",
+      "Stressed",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Sour",
+      "Spicy"
+    ],
+    "nutritionTags": [
+      "Warming",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Chicken",
+      "Coconut milk",
+      "Galangal",
+      "Lime",
+      "Mushroom"
+    ],
+    "steps": [
+      "Simmer galangal in coconut milk.",
+      "Add chicken and mushroom.",
+      "Season with lime and fish sauce.",
+      "Garnish with cilantro."
+    ]
+  },
+  {
+    "id": "crab-cakes",
+    "name": "Crab Cakes",
+    "photoUrl": "https://images.unsplash.com/photo-1534080564583-6be75777b70b?w=500&q=70",
+    "emoji": "🦀",
+    "cuisine": "Western",
+    "mainIngredient": "Seafood",
+    "timeMin": 30,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Romantic",
+      "Happy"
+    ],
+    "tasteTags": [
+      "Savory",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Protein"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Crab meat",
+      "Breadcrumbs",
+      "Egg",
+      "Mayo",
+      "Lemon"
+    ],
+    "steps": [
+      "Mix crab with breadcrumbs and egg.",
+      "Shape into patties.",
+      "Pan-fry until golden.",
+      "Serve with lemon."
+    ]
+  },
+  {
+    "id": "kimchi-fried-rice",
+    "name": "Kimchi Fried Rice",
+    "photoUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb87e?w=500&q=70",
+    "emoji": "🍚",
+    "cuisine": "Korean",
+    "mainIngredient": "Noodles/Rice",
+    "timeMin": 15,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Tired",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Warming"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Cold rice",
+      "Kimchi",
+      "Egg",
+      "Spam",
+      "Scallion"
+    ],
+    "steps": [
+      "Fry kimchi until fragrant.",
+      "Add rice and spam.",
+      "Toss until heated through.",
+      "Top with a fried egg."
+    ]
+  },
+  {
+    "id": "steamed-egg-custard",
+    "name": "Silky Steamed Egg",
+    "photoUrl": "https://images.unsplash.com/photo-1607330289024-1535c6b4e1c2?w=500&q=70",
+    "emoji": "🥚",
+    "cuisine": "Chinese",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Tired",
+      "Cozy"
+    ],
+    "tasteTags": [
+      "Light",
+      "Savory"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Egg",
+      "Warm water",
+      "Soy sauce",
+      "Sesame oil",
+      "Scallion"
+    ],
+    "steps": [
+      "Beat egg with warm water.",
+      "Strain into a bowl.",
+      "Steam gently until just set.",
+      "Drizzle soy and sesame oil."
+    ]
+  },
+  {
+    "id": "affogato",
+    "name": "Affogato",
+    "photoUrl": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500&q=70",
+    "emoji": "🍨",
+    "cuisine": "Italian",
+    "mainIngredient": "Veggie",
+    "timeMin": 5,
+    "calorieLevel": "med",
+    "moodTags": [
+      "Happy",
+      "Romantic",
+      "Tired"
+    ],
+    "tasteTags": [
+      "Sweet",
+      "Rich"
+    ],
+    "nutritionTags": [
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "ingredients": [
+      "Vanilla gelato",
+      "Espresso",
+      "Cocoa",
+      "Biscotti",
+      "Sugar"
+    ],
+    "steps": [
+      "Scoop gelato into a glass.",
+      "Pull a hot shot of espresso.",
+      "Pour over the gelato.",
+      "Serve with biscotti."
+    ]
+  },
+  {
+    "id": "larb-style-tofu",
+    "name": "Crispy Tofu Larb",
+    "photoUrl": "https://images.unsplash.com/photo-1604908554007-9b3e7d1d4eae?w=500&q=70",
+    "emoji": "🥗",
+    "cuisine": "Thai",
+    "mainIngredient": "Tofu/Egg",
+    "timeMin": 20,
+    "calorieLevel": "low",
+    "moodTags": [
+      "Happy",
+      "Craving"
+    ],
+    "tasteTags": [
+      "Spicy",
+      "Sour"
+    ],
+    "nutritionTags": [
+      "Protein",
+      "Low cal"
+    ],
+    "seasonTags": [
+      "Summer"
+    ],
+    "ingredients": [
+      "Firm tofu",
+      "Lime",
+      "Chili",
+      "Mint",
+      "Toasted rice"
+    ],
+    "steps": [
+      "Crumble and crisp the tofu.",
+      "Dress with lime and chili.",
+      "Toss with herbs and toasted rice.",
+      "Serve in lettuce cups."
+    ]
+  }
+]
